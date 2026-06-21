@@ -1,0 +1,23 @@
+==================================================
+          ALL CUSTOMERS SUMMARY REPORT
+==================================================
+Report Generated: Sun Jun 21 13:05:20 2026
+
+Customer          Total Borrowed        Total Returned      Currently Borrowed
+======================================================================
+su                1                     0                   1
+Ali Ahmad         11                    3                   8
+customer1         2                     1                   1
+customer2         1                     0                   1
+user1             4                     0                   4
+
+==================================================
+                      TOTALS
+==================================================
+Total Customers          : 5
+Total Books Borrowed     : 19
+Total Books Returned     : 4
+Total Currently Borrowed : 15
+
+==================================================
+End of Report

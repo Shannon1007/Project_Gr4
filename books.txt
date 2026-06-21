@@ -1,0 +1,50 @@
+B001|The Hunger Games|Suzanne Collins|Dystopian|2008|4
+B002|Harry Potter and the Sorcerer's Stone|J.K. Rowling|Fantasy|1997|6
+B003|The Hobbit|J.R.R. Tolkien|Fantasy|1937|4
+B004|The Lion, the Witch and the Wardrobe|C.S. Lewis|Fantasy|1950|6
+B005|Percy Jackson and the Lightning Thief|Rick Riordan|Adventure|2005|4
+B006|The Maze Runner|James Dashner|Dystopian|2009|4
+B007|Divergent|Veronica Roth|Dystopian|2011|5
+B008|The Giver|Lois Lowry|Dystopian|1993|4
+B009|A Wrinkle in Time|Madeleine L'Engle|Fantasy|1962|4
+B010|The Golden Compass|Philip Pullman|Fantasy|1995|4
+B011|The Book of Three|Lloyd Alexander|Fantasy|1964|3
+B012|The Alchemist|Paulo Coelho|Fiction|1988|5
+B013|The Da Vinci Code|Dan Brown|Mystery|2003|3
+B014|The Notebook|Nicholas Sparks|Romance|1996|4
+B015|The Kite Runner|Khaled Hosseini|Fiction|2003|5
+B016|The Fault in Our Stars|John Green|Young Adult|2012|4
+B017|The Help|Kathryn Stockett|Historical|2009|4
+B018|Life of Pi|Yann Martel|Adventure|2001|2
+B019|The Book Thief|Markus Zusak|Historical|2005|4
+B020|Gone Girl|Gillian Flynn|Thriller|2012|3
+B021|The Girl with the Dragon Tattoo|Stieg Larsson|Mystery|2005|4
+B022|The Shining|Stephen King|Horror|1977|3
+B023|The Silence of the Lambs|Thomas Harris|Thriller|1988|3
+B024|The Godfather|Mario Puzo|Crime|1969|2
+B025|The Handmaid's Tale|Margaret Atwood|Dystopian|1985|3
+B026|Beloved|Toni Morrison|Historical|1987|2
+B027|The Color Purple|Alice Walker|Fiction|1982|3
+B028|The Joy Luck Club|Amy Tan|Fiction|1989|3
+B029|Eat, Pray, Love|Elizabeth Gilbert|Memoir|2006|3
+B030|Wild|Cheryl Strayed|Memoir|2012|2
+B031|Into the Wild|Jon Krakauer|Non-Fiction|1996|3
+B032|The Art of War|Sun Tzu|Philosophy|500|3
+B033|Think and Grow Rich|Napoleon Hill|Self-Help|1937|3
+B034|The Intelligent Investor|Benjamin Graham|Finance|1949|3
+B035|Rich Dad Poor Dad|Robert Kiyosaki|Finance|1997|3
+B036|The Little Prince|Antoine de Saint-Exupery|Fiction|1943|4
+B037|The Old Man and the Sea|Ernest Hemingway|Fiction|1952|3
+B038|The Great Gatsby|F. Scott Fitzgerald|Classic|1925|4
+B039|To Kill a Mockingbird|Harper Lee|Classic|1960|4
+B040|Pride and Prejudice|Jane Austen|Romance|1813|3
+B041|Wuthering Heights|Emily Bronte|Romance|1847|2
+B042|Jane Eyre|Charlotte Bronte|Romance|1847|3
+B043|Moby Dick|Herman Melville|Adventure|1851|2
+B044|The Adventures of Tom Sawyer|Mark Twain|Adventure|1876|3
+B045|Alice in Wonderland|Lewis Carroll|Fantasy|1865|3
+B046|The Secret Garden|Frances Hodgson Burnett|Children|1911|4
+B047|The Wind in the Willows|Kenneth Grahame|Children|1908|3
+B048|Anne of Green Gables|L.M. Montgomery|Children|1908|3
+B049|Little Women|Louisa May Alcott|Classic|1868|3
+B050|The Call of the Wild|Jack London|Adventure|1903|2

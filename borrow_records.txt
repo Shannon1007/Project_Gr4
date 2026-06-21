@@ -1,0 +1,19 @@
+BR1008|B035|user1|Sun Jun 21 12:44:14 2026|Not Yet|Not Returned
+BR1006|B024|user1|Sun Jun 21 12:44:06 2026|Not Yet|Not Returned
+BR1004|B050|user1|Sun Jun 21 12:43:52 2026|Not Yet|Not Returned
+BR1002|B001|user1|Sun Jun 21 12:43:43 2026|Not Yet|Not Returned
+BR1005|B007|Ali Ahmad|Sun Jun 21 09:40:11 2026|Sun Jun 21 09:41:46 2026|Returned
+BR1003|B001|Ali Ahmad|Sun Jun 21 09:38:59 2026|Sun Jun 21 09:40:40 2026|Returned
+BR1002|B005|Ali Ahmad|Sun Jun 21 09:14:07 2026|Not Yet|Not Returned
+BR1001|B001|customer1|2026-06-19 10:00:00|2026-07-19 14:30:00|Not Returned
+BR1002|B005|customer2|2026-06-18 09:30:00|2026-07-18 16:00:00|Not Returned
+BR1003|B003|customer1|2026-06-15 14:30:00|2026-07-15 15:45:00|Returned
+BR1006|B001|Ali Ahmad|Sun Jun 21 08:38:44 2026|Sun Jun 21 09:37:25 2026|Returned
+BR1008|B002|Ali Ahmad|Sun Jun 21 08:43:47 2026|Not Yet|Not Returned
+BR1010|B003|Ali Ahmad|Sun Jun 21 08:44:00 2026|Not Yet|Not Returned
+BR1012|B018|Ali Ahmad|Sun Jun 21 08:44:21 2026|Not Yet|Not Returned
+BR1014|B024|Ali Ahmad|Sun Jun 21 08:44:30 2026|Not Yet|Not Returned
+BR1016|B027|Ali Ahmad|Sun Jun 21 08:44:38 2026|Not Yet|Not Returned
+BR1018|B030|Ali Ahmad|Sun Jun 21 08:44:55 2026|Not Yet|Not Returned
+BR1002|B039|Ali Ahmad|Sun Jun 21 09:29:24 2026|Not Yet|Not Returned
+BR1002|B032|su|Sun Jun 21 10:12:48 2026|Not Yet|Not Returned

@@ -1,0 +1,92 @@
+==================================================
+          VISTA SMART LIBRARY SYSTEM
+           SUMMARY REPORT
+==================================================
+Report Generated: Sun Jun 21 10:12:02 2026
+
+=== GENERAL STATISTICS ===
+Total Books in System  : 50
+Total Copies Available : 176
+Books Available        : 50
+Books Borrowed         : 0
+Oldest Book Year       : 500
+Newest Book Year       : 2012
+
+=== CATEGORY DISTRIBUTION ===
+Category                 Count
+------------------------------------------
+  Adventure: 5 books
+  Children: 3 books
+  Classic: 3 books
+  Crime: 1 books
+  Dystopian: 5 books
+  Fantasy: 7 books
+  Fiction: 6 books
+  Finance: 2 books
+  Historical: 3 books
+  Horror: 1 books
+  Memoir: 2 books
+  Mystery: 2 books
+  Non-Fiction: 1 books
+  Philosophy: 1 books
+  Romance: 4 books
+  Self-Help: 1 books
+  Thriller: 2 books
+  Young Adult: 1 books
+
+=== COMPLETE BOOK LIST ===
+ID      Title                                   Author                Category      Year    Qty   Status
+------------------------------------------------------------------------------------------------------------
+B001    The Hunger Games                        Suzanne Collins       Dystopian     2008    5     Available
+B002    Harry Potter and the Sorcerer's Stone   J.K. Rowling          Fantasy       1997    6     Available
+B003    The Hobbit                              J.R.R. Tolkien        Fantasy       1937    4     Available
+B004    The Lion, the Witch and the Wardrobe    C.S. Lewis            Fantasy       1950    6     Available
+B005    Percy Jackson and the Lightning Thief   Rick Riordan          Adventure     2005    4     Available
+B006    The Maze Runner                         James Dashner         Dystopian     2009    4     Available
+B007    Divergent                               Veronica Roth         Dystopian     2011    5     Available
+B008    The Giver                               Lois Lowry            Dystopian     1993    4     Available
+B009    A Wrinkle in Time                       Madeleine L'Engle     Fantasy       1962    4     Available
+B010    The Golden Compass                      Philip Pullman        Fantasy       1995    4     Available
+B011    The Book of Three                       Lloyd Alexander       Fantasy       1964    3     Available
+B012    The Alchemist                           Paulo Coelho          Fiction       1988    5     Available
+B013    The Da Vinci Code                       Dan Brown             Mystery       2003    3     Available
+B014    The Notebook                            Nicholas Sparks       Romance       1996    4     Available
+B015    The Kite Runner                         Khaled Hosseini       Fiction       2003    5     Available
+B016    The Fault in Our Stars                  John Green            Young Adult   2012    4     Available
+B017    The Help                                Kathryn Stockett      Historical    2009    4     Available
+B018    Life of Pi                              Yann Martel           Adventure     2001    2     Available
+B019    The Book Thief                          Markus Zusak          Historical    2005    4     Available
+B020    Gone Girl                               Gillian Flynn         Thriller      2012    3     Available
+B021    The Girl with the Dragon Tattoo         Stieg Larsson         Mystery       2005    4     Available
+B022    The Shining                             Stephen King          Horror        1977    3     Available
+B023    The Silence of the Lambs                Thomas Harris         Thriller      1988    3     Available
+B024    The Godfather                           Mario Puzo            Crime         1969    3     Available
+B025    The Handmaid's Tale                     Margaret Atwood       Dystopian     1985    3     Available
+B026    Beloved                                 Toni Morrison         Historical    1987    2     Available
+B027    The Color Purple                        Alice Walker          Fiction       1982    3     Available
+B028    The Joy Luck Club                       Amy Tan               Fiction       1989    3     Available
+B029    Eat, Pray, Love                         Elizabeth Gilbert     Memoir        2006    3     Available
+B030    Wild                                    Cheryl Strayed        Memoir        2012    2     Available
+B031    Into the Wild                           Jon Krakauer          Non-Fiction   1996    3     Available
+B032    The Art of War                          Sun Tzu               Philosophy    500     4     Available
+B033    Think and Grow Rich                     Napoleon Hill         Self-Help     1937    3     Available
+B034    The Intelligent Investor                Benjamin Graham       Finance       1949    3     Available
+B035    Rich Dad Poor Dad                       Robert Kiyosaki       Finance       1997    4     Available
+B036    The Little Prince                       Antoine de Saint-...  Fiction       1943    4     Available
+B037    The Old Man and the Sea                 Ernest Hemingway      Fiction       1952    3     Available
+B038    The Great Gatsby                        F. Scott Fitzgerald   Classic       1925    4     Available
+B039    To Kill a Mockingbird                   Harper Lee            Classic       1960    4     Available
+B040    Pride and Prejudice                     Jane Austen           Romance       1813    3     Available
+B041    Wuthering Heights                       Emily Bronte          Romance       1847    2     Available
+B042    Jane Eyre                               Charlotte Bronte      Romance       1847    3     Available
+B043    Moby Dick                               Herman Melville       Adventure     1851    2     Available
+B044    The Adventures of Tom Sawyer            Mark Twain            Adventure     1876    3     Available
+B045    Alice in Wonderland                     Lewis Carroll         Fantasy       1865    3     Available
+B046    The Secret Garden                       Frances Hodgson B...  Children      1911    4     Available
+B047    The Wind in the Willows                 Kenneth Grahame       Children      1908    3     Available
+B048    Anne of Green Gables                    L.M. Montgomery       Children      1908    3     Available
+B049    Little Women                            Louisa May Alcott     Classic       1868    3     Available
+B050    The Call of the Wild                    Jack London           Adventure     1903    3     Available
+
+==================================================
+End of Report
